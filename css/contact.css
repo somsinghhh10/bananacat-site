@@ -1,0 +1,67 @@
+/* Contact page. Load after whats-new.css */
+#fx{position:fixed;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:1}
+.cmain{position:relative;z-index:2;min-height:100vh;box-sizing:border-box;display:flex;align-items:center;padding:100px 28px 48px}
+.chero{width:100%;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:30px}
+.copy>*{animation:rise .8s steps(8) both}
+.copy>*:nth-child(2){animation-delay:.1s}.copy>*:nth-child(3){animation-delay:.2s}.copy>*:nth-child(4){animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+.chero h1{font-family:'Fredoka','Trebuchet MS',sans-serif;font-weight:600;font-size:clamp(40px,6.4vw,84px);line-height:1.02;margin:16px 0 12px;text-shadow:5px 5px 0 rgba(255,214,58,.22)}
+.chero h1 span{color:var(--yellow)}
+.chero .lede{max-width:46ch;margin:0 0 22px}
+.form{padding:22px 24px;max-width:560px}
+fieldset{border:0;margin:0 0 16px;padding:0}
+legend,.fld>span{display:block;font-size:14px;font-weight:700;color:#e6dfe3;margin-bottom:8px;padding:0}
+.fld i{font-weight:400;color:#a89ba3;font-style:normal}
+.topics{display:flex;flex-wrap:wrap;gap:8px}
+.topics legend{width:100%}
+.topics label{position:relative;cursor:pointer}
+.topics input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.topics span{display:inline-block;padding:7px 15px;border-radius:999px;font-size:14px;color:#e6dfe3;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.05);transition:background .15s,color .15s}
+.topics label:hover span{background:rgba(255,255,255,.12)}
+.topics input:checked+span{background:var(--yellow);border-color:var(--yellow);color:#1b1600;font-weight:700}
+.topics input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+.fld{display:block;margin-bottom:14px}
+input[type=text],textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:11px 14px;cursor:text;transition:border-color .15s,background .15s}
+textarea{resize:vertical;min-height:120px;line-height:1.5}
+input::placeholder,textarea::placeholder{color:#8f848a}
+input:focus,textarea:focus{outline:none;border-color:var(--yellow);background:rgba(255,255,255,.09)}
+.row{display:flex;justify-content:space-between;gap:12px;margin:-6px 0 14px;font-size:13px;min-height:18px}
+.count{color:#a89ba3}.err{color:#ff9fb8}
+.shake{animation:shake .4s steps(8)}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.sendwrap{position:relative;display:inline-block;filter:drop-shadow(0 6px 0 #b58a00);transition:transform .12s steps(2),filter .12s steps(2)}
+.sendwrap::before{content:'';position:absolute;inset:-26px;z-index:-1;background:radial-gradient(closest-side,rgba(255,214,58,.4),transparent);animation:glow 2.4s steps(8) infinite}
+@keyframes glow{50%{opacity:.35;transform:scale(1.12)}}
+.send{display:flex;align-items:center;gap:12px;padding:16px 32px;font:600 20px 'Fredoka','Trebuchet MS',sans-serif;color:#1b1600;background:var(--yellow);border:0;cursor:pointer;transition:background .12s steps(2);
+ clip-path:polygon(0 10px,5px 10px,5px 5px,10px 5px,10px 0,calc(100% - 10px) 0,calc(100% - 10px) 5px,calc(100% - 5px) 5px,calc(100% - 5px) 10px,100% 10px,100% calc(100% - 10px),calc(100% - 5px) calc(100% - 10px),calc(100% - 5px) calc(100% - 5px),calc(100% - 10px) calc(100% - 5px),calc(100% - 10px) 100%,10px 100%,10px calc(100% - 5px),5px calc(100% - 5px),5px calc(100% - 10px),0 calc(100% - 10px))}
+.send svg{width:24px;height:24px;flex:none}
+.sendwrap:hover{transform:translateY(-3px);filter:drop-shadow(0 9px 0 #b58a00)}
+.sendwrap:hover .send{background:#fff}
+.sendwrap:active{transform:translateY(4px);filter:drop-shadow(0 2px 0 #b58a00)}
+.sendwrap:focus-within{outline:3px solid #fff;outline-offset:8px}
+.fine{margin:16px 0 0;font-size:13px;color:#a89ba3;line-height:1.5}
+.fine a{color:var(--yellow)}
+.stage{aspect-ratio:0.744;width:min(100%,clamp(260px,34vw,440px),calc((100vh - 170px)*0.744));justify-self:center}
+/* email app picker */
+.sheet{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:rgba(5,5,5,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.sheet[hidden]{display:none}
+.panel{width:min(460px,100%);padding:26px;border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.28);box-shadow:0 20px 60px rgba(0,0,0,.6);animation:pop .25s steps(5)}
+@keyframes pop{from{transform:scale(.9);opacity:0}}
+.panel h2{font-family:'Fredoka','Trebuchet MS',sans-serif;font-weight:600;font-size:26px;margin:0 0 6px}
+.panel p{margin:0 0 18px;color:#d8d1d5;font-size:15px;line-height:1.5}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts button{display:flex;align-items:center;gap:10px;font:600 15px 'Trebuchet MS',sans-serif;color:#fff;text-align:left;padding:13px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);cursor:pointer;transition:background .15s,transform .15s}
+.opts button:hover,.opts button:focus-visible{background:rgba(255,255,255,.18);transform:translateY(-2px);outline:none}
+.opts button:focus-visible{box-shadow:0 0 0 2px var(--yellow)}
+.opts i{flex:none;width:14px;height:14px;display:block}
+.cancel{margin-top:14px;font:inherit;font-size:14px;color:#cfc8cc;background:none;border:0;cursor:pointer;padding:6px 4px;text-decoration:underline}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:30;padding:11px 20px;border-radius:999px;background:var(--yellow);color:#1b1600;font-weight:700;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media (max-width:900px){
+  .cmain{padding-top:92px}
+  .chero{grid-template-columns:1fr;gap:34px}
+  .form{max-width:none}
+  .stage{width:min(66vw,320px)}
+}
+@media (max-width:430px){.opts{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.copy>*,.sendwrap::before,.panel,.shake{animation:none}}

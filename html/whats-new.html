@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What’s New · Banana</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&display=swap">
+<link rel="stylesheet" href="/css/whats-new.css">
+</head>
+<body class="wn">
+<canvas id="bg" aria-hidden="true"></canvas>
+<canvas id="cat" aria-hidden="true"></canvas>
+<header>
+  <nav aria-label="Main">
+    <a href="/index.html" id="home">Home</a><a href="/html/whats-new.html" id="newlink" aria-current="page">What’s New</a><a href="/html/guide.html">Guide</a><a href="/html/download.html">Download</a><a href="/html/contact.html">Contact</a>
+  </nav>
+</header>
+<svg id="custom-cursor" aria-hidden="true" viewBox="0 0 32 32"><path class="arrow" d="M2 1 29 10Q32 11 29 13L18 17 14 29Q13 32 11 29Z"></path></svg>
+<main id="notes">
+  <div class="hero">
+  <span class="chip">Latest release</span>
+  <h1>What’s new in <span>Banana</span></h1>
+  <p class="lede">The first release of Banana, an AI cat assistant in a banana costume that lives on your screen. It does PC tasks, can’t talk (it only meows), and shows captions and emotions powered by BananaCat’s online cat service.</p>
+  <div class="rel"><b>v1.0.0</b><span>First release &middot; Windows desktop app</span></div>
+  </div>
+  <div class="zig">
+    <section class="card l"><h2>A cat that lives on your screen</h2><ul>
+      <li>Sits bottom right with a tray icon. <b>Drag it anywhere</b> (it complains).</li>
+      <li><b>Poke it</b> for a meow and a squish. Head, belly, feet and banana top each react differently. Spam it and it hisses, then runs away.</li>
+      <li><b>Double-click</b> opens a text box with a mic button for voice.</li>
+      <li>Idle life: licks its paws, yawns, wanders, chases your cursor, faints dramatically and does zoomies. Autonomy can be turned off.</li>
+      <li>A stretch and water break reminder every hour by default, adjustable to a minimum of 15 minutes.</li></ul></section>
+    <section class="card r"><h2>Voice and wake word</h2><ul>
+      <li>Say <b>“Banana”</b> followed by a command to run it hands-free.</li>
+      <li>Say “Banana” on its own and keep giving commands without repeating it.</li>
+      <li>After three silent listening windows the cat goes to sleep. Say “Banana” to wake it.</li>
+      <li>Wake-word listening is on by default and can be switched off from the tray. The mic button still records one request.</li>
+      <li>Speech is recognised online, not by a local or offline model.</li></ul></section>
+    <section class="card l"><h2>Emotions and meows</h2><ul>
+      <li><b>13 emotion illustrations</b> that cross-fade with a squash-and-stretch transition: angry, confused, curious, evil, excited, happy, listening, love, sad, sleepy, smug, surprised and thinking.</li>
+      <li>Extra poses for confused, proud, shy, surprised and relieved, plus idle stretch, loaf, blink and a small dance.</li>
+      <li>Answers come as meows: <b>yes</b> is a happy rising meow, <b>no</b> a low growl-meow, <b>sorry</b> a soft whimper.</li>
+      <li>Pokes, typing, voice and menus each have their own short mews, with several variations per emotion.</li></ul></section>
+    <section class="card r"><h2>Personalities and modes</h2>
+      <div class="pills y"><span>0 Drama</span><span>Calm</span><span>Normal (default)</span><span>Extra Dramatic</span></div>
+      <div class="pills"><span>Normal</span><span>Study / Focus</span><span>Meeting</span><span>Presentation</span><span>Creator / Streaming</span><span>Chill</span></div>
+      <ul><li>Study / Focus gives a gentle break reminder every 25 minutes. Meeting mutes meows. Presentation hides the cat.</li>
+      <li><b>Game mode</b> switches to the serious outfit and stops antics. Choose whether listed apps are never closed, asked about each time, asked once, or sent a normal close request. It never force-terminates an app.</li>
+      <li><b>Focus mode</b> makes the cat nap and vanish until you say “exit focus mode” or use the tray.</li>
+      <li>Personality and mode choices are remembered across restarts.</li></ul></section>
+    <section class="card l"><h2>PC actions</h2><ul>
+      <li><b>Screenshots</b> saved locally to Pictures/Banana/Screenshots.</li>
+      <li><b>Wi-Fi</b> name and signal strength. Saved network passwords are never read or returned.</li>
+      <li><b>Volume</b> up, down or mute, and persistent <b>reminders</b> in the tray that you can set, list and cancel.</li>
+      <li><b>Websites:</b> open common sites like YouTube, Instagram and Facebook by name, or any HTTP(S) address. Ask for a YouTube video or song and the first safe result opens.</li>
+      <li><b>Files:</b> search local drives by name with a picker for duplicate matches, open a file, list recently modified folders, or write a new note (.txt, .py, .md or .json) in Documents/Banana/Notes that opens in Notepad. File paths and contents are not sent online.</li>
+      <li><b>Delete</b> moves one named file to the Recycle Bin after you confirm. It never touches folders or erases permanently.</li>
+      <li><b>Screen help:</b> ask what’s on your screen, or have Banana briefly mark where an item is. It never clicks or changes anything.</li>
+      <li><b>Guided Windows settings</b> for Bluetooth, airplane mode, accessibility, live captions, energy saver, hotspot, projection, display, theme, wallpaper and linked devices. You choose the actual control.</li></ul></section>
+    <section class="card r"><h2>Safety</h2><ul>
+      <li>Three tiers: <b>basic</b> actions run instantly, <b>confirm</b> actions ask Yes or No, and <b>risky</b> actions always need a fresh choice.</li>
+      <li>Confirm by button or by voice. Typing “yes” is never required.</li>
+      <li>Shutdown, restart, sleep, hibernate, lock and display switching all need confirmation.</li>
+      <li>“Don’t show again” works for notices and low-risk choices. High-impact actions always ask again.</li></ul></section>
+    <section class="card l"><h2>Privacy and local data</h2><ul>
+      <li>Setup can optionally ask for a preferred name and interests. They are stored locally and sent with assistant requests. Age is not collected and no emotional profile is inferred.</li>
+      <li><b>Chat history</b> and <b>screen-time tracking</b> are separate opt-ins. Chats stay local (up to 100 messages). Screen time stores approximate app process names only, never window titles or screen contents.</li>
+      <li>View the report and clear either data set from Options.</li>
+      <li>The idle screen check is opt-in, runs about an hour after your last interaction, and doesn’t save the image. The interval is adjustable, or turn it off.</li></ul></section>
+    <section class="card r"><h2>Installer and updates</h2><ul>
+      <li>A glass-style Windows installer with the Banana Cat logo supports install, repair, update and uninstall. It installs per user with desktop, Start Menu and startup shortcuts.</li>
+      <li>Uninstalling keeps your chats, reminders, profile and settings by default. Erasing them is a separate, irreversible option that asks you to confirm.</li>
+      <li><b>Built-in updates:</b> Banana checks at startup and daily, and reminds you at most once a week per version. Use <b>Check for updates</b> in Options any time.</li>
+      <li>Updates are verified against published SHA-256 digests, keep your local data, and don’t repeat onboarding.</li>
+      <li>An internet connection is needed during setup and updates.</li></ul></section>
+  </div>
+  <p class="foot">Setup and usage instructions live in the <a href="/html/guide.html">guide</a>.</p>
+</main>
+<script src="/js/background.js"></script>
+<script src="/js/scroll-fx.js"></script>
+<script src="/js/custom-cursor.js"></script>
+</body>
+</html>
